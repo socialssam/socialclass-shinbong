@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>재미있는 사회 지도 퀴즈!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>🗺️ 도전! 사회 지도 퀴즈 🗺️</h1>
+        
+        <div id="quiz-box">
+            <h2 id="question">질문이 여기에 표시됩니다.</h2>
+            <div id="choices">
+                </div>
+        </div>
+
+        <div id="result-box" class="hidden">
+            <h2>🎉 퀴즈 완료! 🎉</h2>
+            <p id="score-text">점수가 여기에 표시됩니다.</p>
+            <button id="restart-btn" onclick="restartQuiz()">다시 풀기</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
