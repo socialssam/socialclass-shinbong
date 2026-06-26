@@ -1,0 +1,82 @@
+/* 전체 배경 및 폰트 설정 */
+body {
+    font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+    background-color: #e0f7fa; /* 연한 하늘색 배경 (지구 느낌) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* 퀴즈 컨테이너 디자인 */
+.quiz-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #00695c;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #333333;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* 선택지 버튼 디자인 */
+#choices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    background-color: #4db6ac;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #00897b;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* 결과창 및 숨김 처리 */
+.hidden {
+    display: none !important;
+}
+
+#result-box h2 {
+    color: #e64a19;
+}
+
+#score-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#restart-btn {
+    background-color: #ff9800;
+}
+
+#restart-btn:hover {
+    background-color: #f57c00;
+}
